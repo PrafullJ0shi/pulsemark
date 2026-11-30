@@ -1,0 +1,1104 @@
+{
+  "database": "MIT-BIH Arrhythmia Database v1.0.0",
+  "lead": "channel 0",
+  "tolerance_ms": 150,
+  "records": 48,
+  "summary": {
+    "pulsemark": {
+      "tp": 109167,
+      "fn": 327,
+      "fp": 1110,
+      "sensitivity": 0.997,
+      "ppv": 0.9899,
+      "f1": 0.9935
+    },
+    "xqrs": {
+      "tp": 108602,
+      "fn": 892,
+      "fp": 767,
+      "sensitivity": 0.9919,
+      "ppv": 0.993,
+      "f1": 0.9924
+    }
+  },
+  "summary_non_paced": {
+    "pulsemark": {
+      "tp": 100420,
+      "fn": 313,
+      "fp": 1105,
+      "sensitivity": 0.9969,
+      "ppv": 0.9891,
+      "f1": 0.993
+    },
+    "xqrs": {
+      "tp": 99858,
+      "fn": 875,
+      "fp": 748,
+      "sensitivity": 0.9913,
+      "ppv": 0.9926,
+      "f1": 0.9919
+    }
+  },
+  "seconds": {
+    "pulsemark": 6.1,
+    "xqrs": 3.7
+  },
+  "per_record": [
+    {
+      "record": "100",
+      "lead": "MLII",
+      "reference_beats": 2273,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2273,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 2273,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "record": "101",
+      "lead": "MLII",
+      "reference_beats": 1865,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1864,
+        "fn": 1,
+        "fp": 4,
+        "sensitivity": 0.9995,
+        "ppv": 0.9979,
+        "f1": 0.9987
+      },
+      "xqrs": {
+        "tp": 1864,
+        "fn": 1,
+        "fp": 4,
+        "sensitivity": 0.9995,
+        "ppv": 0.9979,
+        "f1": 0.9987
+      }
+    },
+    {
+      "record": "102",
+      "lead": "V5",
+      "reference_beats": 2187,
+      "paced": true,
+      "pulsemark": {
+        "tp": 2187,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 2187,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "record": "103",
+      "lead": "MLII",
+      "reference_beats": 2084,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2083,
+        "fn": 1,
+        "fp": 0,
+        "sensitivity": 0.9995,
+        "ppv": 1.0,
+        "f1": 0.9998
+      },
+      "xqrs": {
+        "tp": 2082,
+        "fn": 2,
+        "fp": 0,
+        "sensitivity": 0.999,
+        "ppv": 1.0,
+        "f1": 0.9995
+      }
+    },
+    {
+      "record": "104",
+      "lead": "V5",
+      "reference_beats": 2229,
+      "paced": true,
+      "pulsemark": {
+        "tp": 2227,
+        "fn": 2,
+        "fp": 2,
+        "sensitivity": 0.9991,
+        "ppv": 0.9991,
+        "f1": 0.9991
+      },
+      "xqrs": {
+        "tp": 2223,
+        "fn": 6,
+        "fp": 17,
+        "sensitivity": 0.9973,
+        "ppv": 0.9924,
+        "f1": 0.9949
+      }
+    },
+    {
+      "record": "105",
+      "lead": "MLII",
+      "reference_beats": 2572,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2563,
+        "fn": 9,
+        "fp": 52,
+        "sensitivity": 0.9965,
+        "ppv": 0.9801,
+        "f1": 0.9882
+      },
+      "xqrs": {
+        "tp": 2568,
+        "fn": 4,
+        "fp": 34,
+        "sensitivity": 0.9984,
+        "ppv": 0.9869,
+        "f1": 0.9927
+      }
+    },
+    {
+      "record": "106",
+      "lead": "MLII",
+      "reference_beats": 2027,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2025,
+        "fn": 2,
+        "fp": 1,
+        "sensitivity": 0.999,
+        "ppv": 0.9995,
+        "f1": 0.9993
+      },
+      "xqrs": {
+        "tp": 1938,
+        "fn": 89,
+        "fp": 1,
+        "sensitivity": 0.9561,
+        "ppv": 0.9995,
+        "f1": 0.9773
+      }
+    },
+    {
+      "record": "107",
+      "lead": "MLII",
+      "reference_beats": 2137,
+      "paced": true,
+      "pulsemark": {
+        "tp": 2129,
+        "fn": 8,
+        "fp": 1,
+        "sensitivity": 0.9963,
+        "ppv": 0.9995,
+        "f1": 0.9979
+      },
+      "xqrs": {
+        "tp": 2134,
+        "fn": 3,
+        "fp": 0,
+        "sensitivity": 0.9986,
+        "ppv": 1.0,
+        "f1": 0.9993
+      }
+    },
+    {
+      "record": "108",
+      "lead": "MLII",
+      "reference_beats": 1763,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1762,
+        "fn": 1,
+        "fp": 69,
+        "sensitivity": 0.9994,
+        "ppv": 0.9623,
+        "f1": 0.9805
+      },
+      "xqrs": {
+        "tp": 1661,
+        "fn": 102,
+        "fp": 269,
+        "sensitivity": 0.9421,
+        "ppv": 0.8606,
+        "f1": 0.8995
+      }
+    },
+    {
+      "record": "109",
+      "lead": "MLII",
+      "reference_beats": 2532,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2528,
+        "fn": 4,
+        "fp": 0,
+        "sensitivity": 0.9984,
+        "ppv": 1.0,
+        "f1": 0.9992
+      },
+      "xqrs": {
+        "tp": 2527,
+        "fn": 5,
+        "fp": 0,
+        "sensitivity": 0.998,
+        "ppv": 1.0,
+        "f1": 0.999
+      }
+    },
+    {
+      "record": "111",
+      "lead": "MLII",
+      "reference_beats": 2124,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2123,
+        "fn": 1,
+        "fp": 1,
+        "sensitivity": 0.9995,
+        "ppv": 0.9995,
+        "f1": 0.9995
+      },
+      "xqrs": {
+        "tp": 2123,
+        "fn": 1,
+        "fp": 0,
+        "sensitivity": 0.9995,
+        "ppv": 1.0,
+        "f1": 0.9998
+      }
+    },
+    {
+      "record": "112",
+      "lead": "MLII",
+      "reference_beats": 2539,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2539,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 2539,
+        "fn": 0,
+        "fp": 1,
+        "sensitivity": 1.0,
+        "ppv": 0.9996,
+        "f1": 0.9998
+      }
+    },
+    {
+      "record": "113",
+      "lead": "MLII",
+      "reference_beats": 1795,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1795,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 1795,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "record": "114",
+      "lead": "V5",
+      "reference_beats": 1879,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1817,
+        "fn": 62,
+        "fp": 521,
+        "sensitivity": 0.967,
+        "ppv": 0.7772,
+        "f1": 0.8618
+      },
+      "xqrs": {
+        "tp": 1870,
+        "fn": 9,
+        "fp": 2,
+        "sensitivity": 0.9952,
+        "ppv": 0.9989,
+        "f1": 0.9971
+      }
+    },
+    {
+      "record": "115",
+      "lead": "MLII",
+      "reference_beats": 1953,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1953,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 1953,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "record": "116",
+      "lead": "MLII",
+      "reference_beats": 2412,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2388,
+        "fn": 24,
+        "fp": 3,
+        "sensitivity": 0.99,
+        "ppv": 0.9987,
+        "f1": 0.9944
+      },
+      "xqrs": {
+        "tp": 2389,
+        "fn": 23,
+        "fp": 2,
+        "sensitivity": 0.9905,
+        "ppv": 0.9992,
+        "f1": 0.9948
+      }
+    },
+    {
+      "record": "117",
+      "lead": "MLII",
+      "reference_beats": 1535,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1535,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 1535,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "record": "118",
+      "lead": "MLII",
+      "reference_beats": 2278,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2278,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 2277,
+        "fn": 1,
+        "fp": 0,
+        "sensitivity": 0.9996,
+        "ppv": 1.0,
+        "f1": 0.9998
+      }
+    },
+    {
+      "record": "119",
+      "lead": "MLII",
+      "reference_beats": 1987,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1987,
+        "fn": 0,
+        "fp": 4,
+        "sensitivity": 1.0,
+        "ppv": 0.998,
+        "f1": 0.999
+      },
+      "xqrs": {
+        "tp": 1987,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "record": "121",
+      "lead": "MLII",
+      "reference_beats": 1863,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1861,
+        "fn": 2,
+        "fp": 0,
+        "sensitivity": 0.9989,
+        "ppv": 1.0,
+        "f1": 0.9995
+      },
+      "xqrs": {
+        "tp": 1862,
+        "fn": 1,
+        "fp": 1,
+        "sensitivity": 0.9995,
+        "ppv": 0.9995,
+        "f1": 0.9995
+      }
+    },
+    {
+      "record": "122",
+      "lead": "MLII",
+      "reference_beats": 2476,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2476,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 2476,
+        "fn": 0,
+        "fp": 1,
+        "sensitivity": 1.0,
+        "ppv": 0.9996,
+        "f1": 0.9998
+      }
+    },
+    {
+      "record": "123",
+      "lead": "MLII",
+      "reference_beats": 1518,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1518,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 1515,
+        "fn": 3,
+        "fp": 0,
+        "sensitivity": 0.998,
+        "ppv": 1.0,
+        "f1": 0.999
+      }
+    },
+    {
+      "record": "124",
+      "lead": "MLII",
+      "reference_beats": 1619,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1613,
+        "fn": 6,
+        "fp": 0,
+        "sensitivity": 0.9963,
+        "ppv": 1.0,
+        "f1": 0.9981
+      },
+      "xqrs": {
+        "tp": 1590,
+        "fn": 29,
+        "fp": 0,
+        "sensitivity": 0.9821,
+        "ppv": 1.0,
+        "f1": 0.991
+      }
+    },
+    {
+      "record": "200",
+      "lead": "MLII",
+      "reference_beats": 2601,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2597,
+        "fn": 4,
+        "fp": 4,
+        "sensitivity": 0.9985,
+        "ppv": 0.9985,
+        "f1": 0.9985
+      },
+      "xqrs": {
+        "tp": 2597,
+        "fn": 4,
+        "fp": 3,
+        "sensitivity": 0.9985,
+        "ppv": 0.9988,
+        "f1": 0.9987
+      }
+    },
+    {
+      "record": "201",
+      "lead": "MLII",
+      "reference_beats": 1963,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1917,
+        "fn": 46,
+        "fp": 0,
+        "sensitivity": 0.9766,
+        "ppv": 1.0,
+        "f1": 0.9881
+      },
+      "xqrs": {
+        "tp": 1887,
+        "fn": 76,
+        "fp": 0,
+        "sensitivity": 0.9613,
+        "ppv": 1.0,
+        "f1": 0.9803
+      }
+    },
+    {
+      "record": "202",
+      "lead": "MLII",
+      "reference_beats": 2136,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2130,
+        "fn": 6,
+        "fp": 0,
+        "sensitivity": 0.9972,
+        "ppv": 1.0,
+        "f1": 0.9986
+      },
+      "xqrs": {
+        "tp": 2126,
+        "fn": 10,
+        "fp": 0,
+        "sensitivity": 0.9953,
+        "ppv": 1.0,
+        "f1": 0.9977
+      }
+    },
+    {
+      "record": "203",
+      "lead": "MLII",
+      "reference_beats": 2980,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2933,
+        "fn": 47,
+        "fp": 27,
+        "sensitivity": 0.9842,
+        "ppv": 0.9909,
+        "f1": 0.9875
+      },
+      "xqrs": {
+        "tp": 2914,
+        "fn": 66,
+        "fp": 18,
+        "sensitivity": 0.9779,
+        "ppv": 0.9939,
+        "f1": 0.9858
+      }
+    },
+    {
+      "record": "205",
+      "lead": "MLII",
+      "reference_beats": 2656,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2653,
+        "fn": 3,
+        "fp": 0,
+        "sensitivity": 0.9989,
+        "ppv": 1.0,
+        "f1": 0.9994
+      },
+      "xqrs": {
+        "tp": 2652,
+        "fn": 4,
+        "fp": 0,
+        "sensitivity": 0.9985,
+        "ppv": 1.0,
+        "f1": 0.9992
+      }
+    },
+    {
+      "record": "207",
+      "lead": "MLII",
+      "reference_beats": 1860,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1855,
+        "fn": 5,
+        "fp": 391,
+        "sensitivity": 0.9973,
+        "ppv": 0.8259,
+        "f1": 0.9036
+      },
+      "xqrs": {
+        "tp": 1812,
+        "fn": 48,
+        "fp": 385,
+        "sensitivity": 0.9742,
+        "ppv": 0.8248,
+        "f1": 0.8933
+      }
+    },
+    {
+      "record": "208",
+      "lead": "MLII",
+      "reference_beats": 2955,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2938,
+        "fn": 17,
+        "fp": 3,
+        "sensitivity": 0.9942,
+        "ppv": 0.999,
+        "f1": 0.9966
+      },
+      "xqrs": {
+        "tp": 2707,
+        "fn": 248,
+        "fp": 6,
+        "sensitivity": 0.9161,
+        "ppv": 0.9978,
+        "f1": 0.9552
+      }
+    },
+    {
+      "record": "209",
+      "lead": "MLII",
+      "reference_beats": 3005,
+      "paced": false,
+      "pulsemark": {
+        "tp": 3005,
+        "fn": 0,
+        "fp": 2,
+        "sensitivity": 1.0,
+        "ppv": 0.9993,
+        "f1": 0.9997
+      },
+      "xqrs": {
+        "tp": 3005,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "record": "210",
+      "lead": "MLII",
+      "reference_beats": 2650,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2619,
+        "fn": 31,
+        "fp": 4,
+        "sensitivity": 0.9883,
+        "ppv": 0.9985,
+        "f1": 0.9934
+      },
+      "xqrs": {
+        "tp": 2590,
+        "fn": 60,
+        "fp": 4,
+        "sensitivity": 0.9774,
+        "ppv": 0.9985,
+        "f1": 0.9878
+      }
+    },
+    {
+      "record": "212",
+      "lead": "MLII",
+      "reference_beats": 2748,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2748,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 2748,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "record": "213",
+      "lead": "MLII",
+      "reference_beats": 3251,
+      "paced": false,
+      "pulsemark": {
+        "tp": 3250,
+        "fn": 1,
+        "fp": 0,
+        "sensitivity": 0.9997,
+        "ppv": 1.0,
+        "f1": 0.9998
+      },
+      "xqrs": {
+        "tp": 3244,
+        "fn": 7,
+        "fp": 0,
+        "sensitivity": 0.9978,
+        "ppv": 1.0,
+        "f1": 0.9989
+      }
+    },
+    {
+      "record": "214",
+      "lead": "MLII",
+      "reference_beats": 2262,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2259,
+        "fn": 3,
+        "fp": 0,
+        "sensitivity": 0.9987,
+        "ppv": 1.0,
+        "f1": 0.9993
+      },
+      "xqrs": {
+        "tp": 2253,
+        "fn": 9,
+        "fp": 0,
+        "sensitivity": 0.996,
+        "ppv": 1.0,
+        "f1": 0.998
+      }
+    },
+    {
+      "record": "215",
+      "lead": "MLII",
+      "reference_beats": 3363,
+      "paced": false,
+      "pulsemark": {
+        "tp": 3363,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 3361,
+        "fn": 2,
+        "fp": 0,
+        "sensitivity": 0.9994,
+        "ppv": 1.0,
+        "f1": 0.9997
+      }
+    },
+    {
+      "record": "217",
+      "lead": "MLII",
+      "reference_beats": 2208,
+      "paced": true,
+      "pulsemark": {
+        "tp": 2204,
+        "fn": 4,
+        "fp": 2,
+        "sensitivity": 0.9982,
+        "ppv": 0.9991,
+        "f1": 0.9986
+      },
+      "xqrs": {
+        "tp": 2200,
+        "fn": 8,
+        "fp": 2,
+        "sensitivity": 0.9964,
+        "ppv": 0.9991,
+        "f1": 0.9977
+      }
+    },
+    {
+      "record": "219",
+      "lead": "MLII",
+      "reference_beats": 2154,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2152,
+        "fn": 2,
+        "fp": 0,
+        "sensitivity": 0.9991,
+        "ppv": 1.0,
+        "f1": 0.9995
+      },
+      "xqrs": {
+        "tp": 2146,
+        "fn": 8,
+        "fp": 0,
+        "sensitivity": 0.9963,
+        "ppv": 1.0,
+        "f1": 0.9981
+      }
+    },
+    {
+      "record": "220",
+      "lead": "MLII",
+      "reference_beats": 2048,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2048,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 2047,
+        "fn": 1,
+        "fp": 0,
+        "sensitivity": 0.9995,
+        "ppv": 1.0,
+        "f1": 0.9998
+      }
+    },
+    {
+      "record": "221",
+      "lead": "MLII",
+      "reference_beats": 2427,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2423,
+        "fn": 4,
+        "fp": 0,
+        "sensitivity": 0.9984,
+        "ppv": 1.0,
+        "f1": 0.9992
+      },
+      "xqrs": {
+        "tp": 2395,
+        "fn": 32,
+        "fp": 0,
+        "sensitivity": 0.9868,
+        "ppv": 1.0,
+        "f1": 0.9934
+      }
+    },
+    {
+      "record": "222",
+      "lead": "MLII",
+      "reference_beats": 2483,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2465,
+        "fn": 18,
+        "fp": 7,
+        "sensitivity": 0.9928,
+        "ppv": 0.9972,
+        "f1": 0.995
+      },
+      "xqrs": {
+        "tp": 2481,
+        "fn": 2,
+        "fp": 1,
+        "sensitivity": 0.9992,
+        "ppv": 0.9996,
+        "f1": 0.9994
+      }
+    },
+    {
+      "record": "223",
+      "lead": "MLII",
+      "reference_beats": 2605,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2595,
+        "fn": 10,
+        "fp": 0,
+        "sensitivity": 0.9962,
+        "ppv": 1.0,
+        "f1": 0.9981
+      },
+      "xqrs": {
+        "tp": 2602,
+        "fn": 3,
+        "fp": 0,
+        "sensitivity": 0.9988,
+        "ppv": 1.0,
+        "f1": 0.9994
+      }
+    },
+    {
+      "record": "228",
+      "lead": "MLII",
+      "reference_beats": 2053,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2052,
+        "fn": 1,
+        "fp": 11,
+        "sensitivity": 0.9995,
+        "ppv": 0.9947,
+        "f1": 0.9971
+      },
+      "xqrs": {
+        "tp": 2048,
+        "fn": 5,
+        "fp": 14,
+        "sensitivity": 0.9976,
+        "ppv": 0.9932,
+        "f1": 0.9954
+      }
+    },
+    {
+      "record": "230",
+      "lead": "MLII",
+      "reference_beats": 2256,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2256,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 2256,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "record": "231",
+      "lead": "MLII",
+      "reference_beats": 1571,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1571,
+        "fn": 0,
+        "fp": 0,
+        "sensitivity": 1.0,
+        "ppv": 1.0,
+        "f1": 1.0
+      },
+      "xqrs": {
+        "tp": 1570,
+        "fn": 1,
+        "fp": 0,
+        "sensitivity": 0.9994,
+        "ppv": 1.0,
+        "f1": 0.9997
+      }
+    },
+    {
+      "record": "232",
+      "lead": "MLII",
+      "reference_beats": 1780,
+      "paced": false,
+      "pulsemark": {
+        "tp": 1780,
+        "fn": 0,
+        "fp": 1,
+        "sensitivity": 1.0,
+        "ppv": 0.9994,
+        "f1": 0.9997
+      },
+      "xqrs": {
+        "tp": 1779,
+        "fn": 1,
+        "fp": 2,
+        "sensitivity": 0.9994,
+        "ppv": 0.9989,
+        "f1": 0.9992
+      }
+    },
+    {
+      "record": "233",
+      "lead": "MLII",
+      "reference_beats": 3079,
+      "paced": false,
+      "pulsemark": {
+        "tp": 3078,
+        "fn": 1,
+        "fp": 0,
+        "sensitivity": 0.9997,
+        "ppv": 1.0,
+        "f1": 0.9998
+      },
+      "xqrs": {
+        "tp": 3064,
+        "fn": 15,
+        "fp": 0,
+        "sensitivity": 0.9951,
+        "ppv": 1.0,
+        "f1": 0.9976
+      }
+    },
+    {
+      "record": "234",
+      "lead": "MLII",
+      "reference_beats": 2753,
+      "paced": false,
+      "pulsemark": {
+        "tp": 2752,
+        "fn": 1,
+        "fp": 0,
+        "sensitivity": 0.9996,
+        "ppv": 1.0,
+        "f1": 0.9998
+      },
+      "xqrs": {
+        "tp": 2750,
+        "fn": 3,
+        "fp": 0,
+        "sensitivity": 0.9989,
+        "ppv": 1.0,
+        "f1": 0.9995
+      }
+    }
+  ]
+}
