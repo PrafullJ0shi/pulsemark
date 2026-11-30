@@ -18,8 +18,8 @@ Raw output: [results/mitdb.json](results/mitdb.json); every record:
 | pulsemark | 0.9969 | 0.9891 | 0.9930 |
 | XQRS (wfdb) | 0.9913 | 0.9926 | 0.9919 |
 
-For context, Pan and Tompkins reported Se 0.9976 and PPV 0.9956 on this database in 1985,
-with their own lead choice and evaluation rules, so the numbers are not directly comparable.
+These are gross totals with the rules in [METHOD.md](METHOD.md). Published figures for other
+detectors use different lead choices and exclusions, so compare with care.
 
 ## Per record
 
