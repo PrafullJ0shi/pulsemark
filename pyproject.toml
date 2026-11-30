@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pulsemark"
+version = "0.1.0"
+description = "Find heartbeats (R-peaks) in an ECG and measure how well it does on the MIT-BIH Arrhythmia Database"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Prafull Joshi", email = "prafulljoshi92@gmail.com"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "wfdb>=4.1", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+pulsemark = "pulsemark.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
