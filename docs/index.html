@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pulsemark: ECG R-peak heartbeat detector benchmarked on MIT-BIH</title>
+  <!-- seo -->
+  <meta name="description" content="Find the R-peaks (heartbeats) in a single-lead ECG and report heart rate. Python Pan-Tompkins detector benchmarked beat by beat on all 48 MIT-BIH records: sensitivity 0.9970, PPV 0.9899.">
+  <meta name="author" content="Prafull Joshi">
+  <link rel="canonical" href="https://prafullj0shi.github.io/pulsemark/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="pulsemark">
+  <meta property="og:title" content="pulsemark: ECG R-peak heartbeat detector benchmarked on MIT-BIH">
+  <meta property="og:description" content="Find the R-peaks (heartbeats) in a single-lead ECG and report heart rate. Python Pan-Tompkins detector benchmarked beat by beat on all 48 MIT-BIH records: sensitivity 0.9970, PPV 0.9899.">
+  <meta property="og:url" content="https://prafullj0shi.github.io/pulsemark/">
+  <meta property="og:image" content="https://prafullj0shi.github.io/pulsemark/assets/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="pulsemark: ECG R-peak heartbeat detector benchmarked on MIT-BIH">
+  <meta name="twitter:description" content="Find the R-peaks (heartbeats) in a single-lead ECG and report heart rate. Python Pan-Tompkins detector benchmarked beat by beat on all 48 MIT-BIH records: sensitivity 0.9970, PPV 0.9899.">
+  <meta name="twitter:image" content="https://prafullj0shi.github.io/pulsemark/assets/social-preview.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --paper:#FAF9F6; --ink:#1B1D22; --muted:#5B606B; --rule:#DAD7CF; --accent:#A3263A; --code:#F1EFEA; }
+    @media (prefers-color-scheme: dark) { :root { --paper:#14161A; --ink:#ECEAE5; --muted:#A2A6AF; --rule:#2C2F36; --accent:#F08A9A; --code:#1D2025; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 'Newsreader', system-ui, sans-serif; }
+    main { max-width: 920px; margin: 0 auto; padding: 56px 24px 72px; }
+    h1 { font-family:'Newsreader', serif; font-size: 56px; line-height:1; margin:0 0 8px; border-left: 8px solid var(--accent); padding-left: 16px; }
+    h2 { font-family:'Newsreader', serif; font-size: 24px; margin: 40px 0 8px; }
+    .lead { font-size: 20px; color: var(--ink); max-width: 760px; }
+    .links { color: var(--muted); }
+    a { color: var(--accent); }
+    pre { background: var(--code); border:1px solid var(--rule); border-radius:4px; padding:16px; overflow:auto; font: 14px/1.5 'IBM Plex Mono', monospace; }
+    figure { margin: 24px 0; } figure img { width:100%; border:1px solid var(--rule); border-radius:4px; }
+    figcaption { color: var(--muted); font-size: 14px; }
+    li { margin: 4px 0; }
+    footer { margin-top: 48px; border-top:1px solid var(--rule); padding-top:16px; color:var(--muted); font-size:14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>pulsemark</h1>
+    <p class="lead">pulsemark finds the R-peaks (heartbeats) in a single-lead ECG and reports heart rate. It comes with a one-command benchmark on all 48 records of the MIT-BIH Arrhythmia Database, so every accuracy claim can be checked. A teaching and research tool, not a medical device.</p>
+    <p class="links"><a href="https://github.com/PrafullJ0shi/pulsemark">Source on GitHub</a> · <a href="https://github.com/PrafullJ0shi/pulsemark/blob/main/docs/METHOD.md">Method</a> · <a href="https://github.com/PrafullJ0shi/pulsemark/blob/main/docs/RESULTS.md">Results</a> · <a href="https://github.com/PrafullJ0shi/pulsemark/blob/main/docs/IMPACT.md">Impact</a></p>
+    <figure><img src="assets/record-100.png" alt="Eight seconds of MIT-BIH record 100 with detected beats" loading="lazy"><figcaption>Eight seconds of MIT-BIH record 100 with detected beats</figcaption></figure>
+    <figure><img src="assets/record-114.png" alt="Record 114: tall T waves counted as extra beats, a known failure" loading="lazy"><figcaption>Record 114: tall T waves counted as extra beats, a known failure</figcaption></figure>
+    <h2>What is measured</h2>
+    <ul>
+      <li>All 48 MIT-BIH records (109,494 annotated beats, 150 ms tolerance): sensitivity 0.9970, positive predictive value 0.9899, F1 0.9935.</li>
+      <li>The XQRS detector from wfdb on the same data: sensitivity 0.9919, PPV 0.9930. pulsemark misses fewer beats (327 against 892) but adds more false ones (1,110 against 767).</li>
+      <li>42 of 48 records reach F1 0.99 or more. It fails on record 114 (PPV 0.777) and record 207, ventricular flutter (PPV 0.826).</li>
+      <li>pytest: 12 passed, 0 failed.</li>
+    </ul>
+    <h2>Install on Windows</h2>
+    <pre>git clone https://github.com/PrafullJ0shi/pulsemark
+cd pulsemark
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -e &quot;.[dev]&quot;</pre>
+    <h2>Use it</h2>
+    <pre>pulsemark detect examples/mitdb-100-10s.csv --fs 360
+{&quot;beats&quot;: 13, &quot;mean_bpm&quot;: 74.4, &quot;min_bpm&quot;: 60.3, &quot;max_bpm&quot;: 91.9, &quot;seconds&quot;: 10.0}
+
+pulsemark bench                     # download MIT-BIH (about 90 MB) and score everything
+pulsemark bench --records 100 114   # a quick subset</pre>
+    <footer>MIT licence. Built with AI-assisted coding; every figure comes from a script in the repository. Source: <a href="https://github.com/PrafullJ0shi/pulsemark">github.com/PrafullJ0shi/pulsemark</a></footer>
+  </main>
+</body>
+</html>
